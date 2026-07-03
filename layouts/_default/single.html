@@ -7,6 +7,6 @@
   <div class="post-body">
     {{ .Content }}
   </div>
-  <p class="back-home"><a href="/">← 記事一覧へ戻る</a></p>
+  <p class="back-home"><a href="{{ "/" | relURL }}">← 記事一覧へ戻る</a></p>
 </article>
 {{ end }}
