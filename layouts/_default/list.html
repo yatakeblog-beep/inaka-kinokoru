@@ -1,0 +1,11 @@
+{{ define "main" }}
+<section class="post-list">
+  {{ range .Pages }}
+  <article class="post-card">
+    <time class="post-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>
+    <h2 class="post-card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <p class="post-summary">{{ .Summary | plainify | truncate 90 }}</p>
+  </article>
+  {{ end }}
+</section>
+{{ end }}

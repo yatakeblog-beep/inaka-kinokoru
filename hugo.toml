@@ -1,0 +1,16 @@
+baseURL = "https://inaka-kinokoru.pages.dev/"
+locale = "ja"
+title = "田舎でこの先生きのこるには"
+hasCJKLanguage = true
+enableEmoji = true
+
+[params]
+  tagline = "十勝の畑作農家が試す、田舎 × DX × サイドFIREの生存戦略"
+  author = "Masato"
+
+[pagination]
+  pagerSize = 10
+
+[markup.goldmark.renderer]
+  # 記事内で必要になったときにHTMLを直接書けるようにする
+  unsafe = true

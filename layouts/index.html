@@ -1,0 +1,13 @@
+{{ define "main" }}
+<section class="post-list">
+  {{ range where .Site.RegularPages "Section" "posts" }}
+  <article class="post-card">
+    <time class="post-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>
+    <h2 class="post-card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <p class="post-summary">{{ .Summary | plainify | truncate 90 }}</p>
+  </article>
+  {{ else }}
+  <p class="empty">記事はまだありません。畑と同じで、これから育てます。</p>
+  {{ end }}
+</section>
+{{ end }}
